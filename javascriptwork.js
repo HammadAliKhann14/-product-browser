@@ -1,5 +1,6 @@
 let heading= document.querySelector("#head")
-newBtn.addEventListener("click",function textChange(){
- heading.innerHTML="afzaad"   
+window.addEventListener("keydown",function(h){
+ if (h.code==="H"){
+    heading.textContent="afzaad"}   
     
 })
