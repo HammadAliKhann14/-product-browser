@@ -56,18 +56,13 @@ function renderProducts(products) {
         </div>
     `);
 
-
     container.innerHTML = cards.join("");
-}function findValue() {
+}
+
+function findValue() {
     const userInput = search.value.trim().toLowerCase();
     renderProducts(products.filter(product => product.title.toLowerCase().includes(userInput)));
 }
 
-search.add
-EventListener("input", findValue);
+search.addEventListener("input", findValue);
 renderProducts(products);
-let 
-for (let i = 0; i < products.length; i++) {
-    const element = products[i];
-}
-console.log(name)
